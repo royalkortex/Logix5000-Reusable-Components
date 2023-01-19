@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <!--Finds the maximum of an array of REAL.-->
-<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="35.00" TargetName="AO_Array_RMAX" TargetType="AddOnInstructionDefinition" TargetRevision="1.0 " TargetLastEdited="2023-01-17T17:38:48.930Z" ContainsContext="true" ExportDate="Tue Jan 17 11:42:53 2023" ExportOptions="References NoRawData L5KData DecoratedData Context Dependencies ForceProtectedEncoding AllProjDocTrans">
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="35.00" TargetName="AO_Array_RMAX" TargetType="AddOnInstructionDefinition" TargetRevision="1.0 " TargetLastEdited="2023-01-19T01:51:29.296Z" ContainsContext="true" ExportDate="Wed Jan 18 19:54:07 2023" ExportOptions="References NoRawData L5KData DecoratedData Context Dependencies ForceProtectedEncoding AllProjDocTrans">
 <Controller Use="Context" Name="DEVPAC">
 <DataTypes Use="Context">
 </DataTypes>
 <AddOnInstructionDefinitions Use="Context">
-<AddOnInstructionDefinition Use="Target" Name="AO_Array_RMAX" Revision="1.0" Vendor="Jeremy Medders" ExecutePrescan="false" ExecutePostscan="false" ExecuteEnableInFalse="false" CreatedDate="2016-12-14T18:51:12.519Z" CreatedBy="APEX\Jeremy" EditedDate="2023-01-17T17:38:48.930Z" EditedBy="APEX\Jeremy"
+<AddOnInstructionDefinition Use="Target" Name="AO_Array_RMAX" Revision="1.0" Vendor="Jeremy Medders" ExecutePrescan="false" ExecutePostscan="false" ExecuteEnableInFalse="false" CreatedDate="2016-12-14T18:51:12.519Z" CreatedBy="APEX\Jeremy" EditedDate="2023-01-19T01:51:29.296Z" EditedBy="APEX\Jeremy"
  SoftwareRevision="v35.00">
 <Description>
 <![CDATA[Finds the maximum of an array of REAL.]]>
@@ -89,36 +89,39 @@
 <![CDATA[Max := Ref_Data[0];]]>
 </Line>
 <Line Number="7">
-<![CDATA[]]>
+<![CDATA[i := 0;]]>
 </Line>
 <Line Number="8">
-<![CDATA[while (i < Size) do]]>
-</Line>
-<Line Number="9">
-<![CDATA[	if (Ref_Data[i] > Max) then]]>
-</Line>
-<Line Number="10">
-<![CDATA[		Max := Ref_Data[i];]]>
-</Line>
-<Line Number="11">
-<![CDATA[	end_if;]]>
-</Line>
-<Line Number="12">
-<![CDATA[	]]>
-</Line>
-<Line Number="13">
-<![CDATA[	i := i + 1;]]>
-</Line>
-<Line Number="14">
-<![CDATA[end_while;]]>
-</Line>
-<Line Number="15">
 <![CDATA[]]>
 </Line>
+<Line Number="9">
+<![CDATA[while (i < Size) do]]>
+</Line>
+<Line Number="10">
+<![CDATA[	if (Ref_Data[i] > Max) then]]>
+</Line>
+<Line Number="11">
+<![CDATA[		Max := Ref_Data[i];]]>
+</Line>
+<Line Number="12">
+<![CDATA[	end_if;]]>
+</Line>
+<Line Number="13">
+<![CDATA[	]]>
+</Line>
+<Line Number="14">
+<![CDATA[	i := i + 1;]]>
+</Line>
+<Line Number="15">
+<![CDATA[end_while;]]>
+</Line>
 <Line Number="16">
-<![CDATA[Val := Max;]]>
+<![CDATA[]]>
 </Line>
 <Line Number="17">
+<![CDATA[Val := Max;]]>
+</Line>
+<Line Number="18">
 <![CDATA[]]>
 </Line>
 </STContent>
