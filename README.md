@@ -1,12 +1,8 @@
-![LL](https://user-images.githubusercontent.com/122491027/215130073-0cc0a52d-6971-4562-80a7-ac4ec14d452d.PNG)
-
 This is my approach to implementing production-ready, "object-oriented" and "functional" styles of programming on Rockwell Logix5000 controllers.
 
 With the exception of supporting sample files (FactoryTalk View ME screens/definitions, etc.), this repository contains only .L5X (Logix 5000 XML) files.
 
 Structured text is generally used for AOI definitions to ease porting between IEC 61131-3 platforms. Dependencies will be documented where possible.
-
-Wiki: https://github.com/JeremyMedders/LogixLibraries/wiki
 
 Content
 ------------
@@ -101,4 +97,4 @@ Always
 - Feel free to ask any questions.
 - Please provide any feedback you have.
 
-JeremyM
+Alberto
